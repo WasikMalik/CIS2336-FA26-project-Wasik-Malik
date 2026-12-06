@@ -17,8 +17,6 @@ project-folder/
 └── README.md
 ```
 
-## Below is an example of instruction on how to test/run the app (first-time setup). 
-## You need to update it to reflect how to test/use your app.
 
 # Running the Project
 In VS Code, open a terminal in the project root (the folder containing both frontend and backend) and run:

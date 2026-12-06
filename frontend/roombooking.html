@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Room Booking - UH Sugar Land Student Center</title>
+    <link rel="stylesheet" href="stlye.css">
+</head>
+</html>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <h2>UH <span>Sugar Land</span></h2>
+                <p>STUDENT CENTER</p>
+            </div>
+            
+            <button class="menu-toggle" id="menuToggle">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="FAQ.html">FAQ</a></li>
+                <li><a href="roombooking.html" class="active">Room Booking</a></li>
+                <li><a href="reference.html">References</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <h1>Room Booking</h1>
+        <p>Reserve a space for studying, meetings, and student events.</p>
+    </section>
+
+    <main class="booking-section">
+        <div class="booking-container">
+
+            <h2>Request a Room Reservation</h2>
+            <p>Complete the form below to check availability and request a reservation.</p>
+
+            <form id="bookingForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">UH Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="roomId">Select a Room</label>
+                    <select id="roomId" name="roomId" required>
+                        <option value="">Choose a room</option>"
+                        <option value="1">Conference Room (Capacity: 20)</option>
+                        <option value="2">Study Room A (Capacity: 6)</option>
+                        <option value="3">Study Room B (Capacity: 6)</option>
+                        <option value="4">Event Room (Capacity: 50)</option>
+                        <option value="5">Meeting Room (Capcitiy: 12)</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Reservation Date</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+
+                <div class="form=row">
+                    <div class="form-group">
+                        <label for="startTime">Start Time</label>
+                        <input type="time" id="startTime" name="startTime" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="endTime">End Time</label>
+                        <input type="time" id="endTime" name="endTime" required>
+                    </div>
+                </div>
+
+                <button type="button" id="checkAvailability" class="booking=button">
+                    Check Availability
+                </button>
+
+                <button type="submit" class="booking-button">
+                    Submit Reservation
+                </button>
+
+                <div id="bookingMessage" class="booking-message"></div>
+
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>University of Houston Sugar Land Student Center</p>
+        <p>&copy; 2026 UH Sugar Land Student Center Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
